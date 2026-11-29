@@ -7,6 +7,7 @@
 
 lib.mkIf osConfig.vris.workstation {
   home.packages = with pkgs; [
+    pokefinder
     picocom
     picard
     pre-commit
