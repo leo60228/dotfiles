@@ -57,6 +57,12 @@
       fsType = "zfs";
     };
 
+    fileSystems."/nix" = {
+      device = "rpool/root/nix";
+      fsType = "zfs";
+      neededForBoot = true;
+    };
+
     fileSystems."/boot" = {
       device = "/dev/disk/by-uuid/5EBE-7AB7";
       fsType = "vfat";
