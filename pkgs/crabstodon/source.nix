@@ -5,14 +5,14 @@
   patches ? [ ],
 }:
 let
-  version = "unstable-2026-10-29";
+  version = "unstable-2026-12-02";
 in
 applyPatches {
   src = fetchFromGitHub {
     owner = "BlaseballCrabs";
     repo = "mastodon";
-    rev = "2dacf1609b4b71dd639fc4d89c677a31ec02c6f1";
-    hash = "sha256-6AHUzxOacUpsy6+HI2c1xA2E7Tvss9RUTiFmbGoRNm8=";
+    rev = "e1c8ba1973451b8ccc1fad5efc313a2894356b51";
+    hash = "sha256-a1tHycHPND7e8plrZuFtdJKTdIGHn8iLrzxSD0TUcwA=";
     passthru = {
       inherit version;
       yarnHash = "sha256-9gHfbjasIpXiOr7lbRV7Na7cu2mDXUXvkV6rTljTAvM=";
