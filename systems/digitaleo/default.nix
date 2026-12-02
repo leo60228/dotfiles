@@ -88,29 +88,6 @@ rec {
     script = "${pkgs.upd8r}/bin/upd8r";
   };
 
-  # Searchdown {{{1
-  virtualisation.oci-containers = {
-    backend = "podman";
-    containers = {
-      searchdown = {
-        image = "registry.gitlab.com/arachnidsgrip/searchdown:latest";
-        environmentFiles = [ "/var/lib/searchdown/.env" ];
-        extraOptions = [
-          "--label=io.containers.autoupdate=registry"
-          "--pull=newer"
-        ];
-      };
-    };
-  };
-
-  systemd.timers.podman-auto-update = {
-    wantedBy = [ "timers.target" ];
-    timerConfig = {
-      OnUnitActiveSet = "10m";
-      Unit = "podman-auto-update.service";
-    };
-  };
-
   # Reposilite {{{1
   systemd.services.reposilite = {
     wantedBy = [ "multi-user.target" ];

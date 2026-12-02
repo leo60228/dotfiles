@@ -373,5 +373,15 @@
     extraOptions = [ "--tz=local" ];
     labels."io.containers.autoupdate" = "registry";
   };
+
+  # Searchdown {{{1
+  virtualisation.oci-containers.containers.searchdown = {
+    image = "registry.gitlab.com/arachnidsgrip/searchdown:latest";
+    environmentFiles = [ "/var/lib/searchdown/.env" ];
+    extraOptions = [
+      "--label=io.containers.autoupdate=registry"
+      "--pull=newer"
+    ];
+  };
   # }}}
 }
