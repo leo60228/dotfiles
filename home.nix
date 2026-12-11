@@ -64,7 +64,7 @@
       signing.behavior = "drop";
       revsets = {
         bookmark-advance-to = "closest_pushable(@)";
-        git-sign-on-push = "~signed() & mine()";
+        git-sign-on-push = "~signed() & (mine() | committer_email(exact-i:'leo@60228.dev'))";
       };
       revset-aliases."closest_pushable(to)" =
         ''heads(::to & mutable() & ~description(exact:"") & (~empty() | merges()))'';
