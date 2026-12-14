@@ -169,6 +169,11 @@ lib.mkIf osConfig.vris.graphical {
           #tabbrowser-tabs:not([overflow="true"]) ~ #alltabs-button {
             display: none !important;
           }
+
+          #unified-extensions-button[attention] > .toolbarbutton-icon,
+          .unified-extensions-item[attention] > .unified-extensions-item-action-button.toolbarbutton-1 > .toolbarbutton-badge-stack {
+            background-image: none !important;
+          }
         '';
       };
   };
