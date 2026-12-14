@@ -181,6 +181,7 @@
     ATTRS{idVendor}=="1781", ATTRS{idProduct}=="0c9f", TAG+="uaccess", MODE="0666"
     ATTRS{idVendor}=="18d1", ATTRS{idProduct}=="5014", TAG+="uaccess", MODE="0666"
     ATTRS{idVendor}=="05c6", ATTRS{idProduct}=="9008", TAG+="uaccess", MODE="0666"
+    SUBSYSTEM=="usb", ATTRS{idVendor}=="359f", ATTRS{idProduct}=="0300|3031|3032|30f1|30f2", MODE="0666", TAG+="uaccess"
   '';
   services.udev.packages = [
     (pkgs.runCommand "udev-rules" { } ''

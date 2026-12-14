@@ -194,6 +194,7 @@ lib.mkIf osConfig.vris.graphical {
           "ArchipelagoLauncher" = "archipelago";
           "libreoffice-writer" = "writer";
           "md.Obsidian" = "obsidian";
+          "org.sigrok." = "org.sigrok.PulseView";
         };
         makeRule = match: desktopfile: {
           inherit match;
